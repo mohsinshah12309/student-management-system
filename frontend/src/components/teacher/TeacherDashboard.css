@@ -1,0 +1,921 @@
+.teacher-dashboard {
+    min-height: 100vh;
+    background: #ced0d7;
+}
+
+.teacher-header {
+    background: linear-gradient(135deg, #b4beec 0%, #423851 100%);
+    color: white;
+    padding: 1.5rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.teacher-header .header-left h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    font-weight: 600;
+
+}
+
+.teacher-header .header-left p {
+    margin: 5px 0 0 0;
+    opacity: 0.9;
+    font-size: 0.9rem;
+    color: black;
+}
+
+.teacher-nav {
+    background: white;
+    padding: 0 2rem;
+    border-bottom: 1px solid #e1e5e9;
+    display: flex;
+    gap: 0;
+}
+
+.nav-btn {
+    background: none;
+    border: none;
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: black !important; /* Changed to black */
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    color: #333 !important; /* Darker black on hover */
+    background: #f8f9fa;
+}
+
+.nav-btn.active {
+    color: #667eea !important; /* Keep blue for active state */
+    border-bottom-color: #667eea;
+    background: #f8f9fa;
+}
+
+.teacher-content {
+    padding: 2rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.tab-content h2 {
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+/* Courses Tab Styles */
+.courses-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 1.5rem;
+}
+
+.course-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border-left: 4px solid #667eea;
+}
+
+.course-card h3 {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.course-card p {
+    color: #666;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.course-actions {
+    margin-top: 1rem;
+}
+
+.action-btn {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.action-btn.primary {
+    background: #667eea;
+    color: white;
+}
+
+.action-btn.primary:hover {
+    background: #5a6fd8;
+    transform: translateY(-2px);
+}
+
+/* Course Selection Styles */
+.course-selection-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.course-selection-card:hover {
+    border-color: #667eea;
+    transform: translateY(-2px);
+}
+
+.course-selection-card h4 {
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.select-btn {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.select-btn:hover {
+    background: #5a6fd8;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+/* Attendance Tab Styles */
+.attendance-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.back-btn {
+    background: #6c757d;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #5a6268;
+}
+
+.session-management {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+}
+
+.session-form {
+    display: flex;
+    gap: 1rem;
+    align-items: end;
+}
+
+.date-input {
+    padding: 0.75rem;
+    border: 2px solid #e1e5e9;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.add-session-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.add-session-btn:hover {
+    background: #218838;
+}
+
+.sessions-list {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+}
+
+.session-card {
+    border: 1px solid #e1e5e9;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    background: #f8f9fa;
+}
+
+.session-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.session-id {
+    font-size: 0.8rem;
+    color: #6c757d;
+    font-family: monospace;
+}
+
+.attendance-marking table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.attendance-marking th {
+    background: #e9ecef;
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+}
+
+.attendance-marking td {
+    padding: 1rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.attendance-buttons {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.attendance-btn {
+    padding: 0.5rem 1rem;
+    border: 2px solid #dee2e6;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.attendance-btn.present {
+    background: #f8f9fa;
+    color: #28a745;
+}
+
+.attendance-btn.present.active {
+    background: #28a745;
+    color: white;
+    border-color: #28a745;
+}
+
+.attendance-btn.absent {
+    background: #f8f9fa;
+    color: #dc3545;
+}
+
+.attendance-btn.absent.active {
+    background: #dc3545;
+    color: white;
+    border-color: #dc3545;
+}
+
+.attendance-btn.late {
+    background: #f8f9fa;
+    color: #ffc107;
+}
+
+.attendance-btn.late.active {
+    background: #ffc107;
+    color: #212529;
+    border-color: #ffc107;
+}
+
+.attendance-summary {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.summary-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.summary-table th {
+    background: #f8f9fa;
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+}
+
+.summary-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.present-count {
+    color: #28a745;
+    font-weight: 600;
+}
+
+.absent-count {
+    color: #dc3545;
+    font-weight: 600;
+}
+
+.late-count {
+    color: #ffc107;
+    font-weight: 600;
+}
+
+.percentage.good {
+    color: #28a745;
+    font-weight: 600;
+}
+
+.percentage.warning {
+    color: #ffc107;
+    font-weight: 600;
+}
+
+.percentage.poor {
+    color: #dc3545;
+    font-weight: 600;
+}
+
+/* Marks Tab Styles */
+.marks-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.header-actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.save-all-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.save-all-btn:hover {
+    background: #218838;
+}
+
+.marks-management {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+}
+
+.marks-table-container {
+    overflow-x: auto;
+}
+
+.marks-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1000px;
+}
+
+.marks-table th {
+    background: #f8f9fa;
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+    white-space: nowrap;
+}
+
+.marks-table td {
+    padding: 0.75rem;
+    border-bottom: 1px solid #dee2e6;
+    vertical-align: middle;
+}
+
+.marks-input {
+    width: 80px;
+    padding: 0.5rem;
+    border: 2px solid #e1e5e9;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.marks-input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.total-marks {
+    font-weight: 600;
+    color: #333;
+}
+
+.grade {
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-align: center;
+    display: inline-block;
+    min-width: 40px;
+}
+
+.grade.a-plus {
+    background: #d4edda;
+    color: #155724;
+}
+
+.grade.a {
+    background: #cce7ff;
+    color: #004085;
+}
+
+.grade.b {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.grade.c {
+    background: #ffeaa7;
+    color: #856404;
+}
+
+.grade.d {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.grade.f {
+    background: #f5c6cb;
+    color: #721c24;
+}
+
+.save-btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.save-btn:hover {
+    background: #0056b3;
+}
+
+.marks-summary {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.summary-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 1rem;
+}
+
+.student-summary {
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 6px;
+    border-left: 4px solid #667eea;
+}
+
+/* Common Styles */
+.no-data-card {
+    background: white;
+    padding: 3rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.no-data-card h3 {
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.no-data-card p {
+    color: #666;
+    margin-bottom: 0.5rem;
+}
+
+.no-sessions, .no-students {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+    padding: 2rem;
+}
+
+.logout-btn {
+    background: rgba(255,255,255,0.2);
+    color: white;
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+    background: rgba(255,255,255,0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .teacher-content {
+        padding: 1rem;
+    }
+    
+    .teacher-nav {
+        padding: 0 1rem;
+        overflow-x: auto;
+    }
+    
+    .nav-btn {
+        padding: 0.75rem 1rem;
+        font-size: 0.85rem;
+        white-space: nowrap;
+    }
+    
+    .attendance-header,
+    .marks-header {
+        flex-direction: column;
+        gap: 1rem;
+        align-items: flex-start;
+    }
+    
+    .header-actions {
+        width: 100%;
+        justify-content: space-between;
+    }
+    
+    .session-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .courses-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.policy-notice {
+    background: #e3f2fd;
+    border: 1px solid #2196f3;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.policy-notice h4 {
+    margin: 0 0 0.5rem 0;
+    color: #1976d2;
+}
+
+.policy-notice ul {
+    margin: 0;
+    padding-left: 1.5rem;
+}
+
+.policy-notice li {
+    margin-bottom: 0.25rem;
+}
+
+/* Assessment Management */
+.assessment-management {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+}
+
+.assessment-form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    align-items: end;
+}
+
+.assessment-type, .assessment-title, .assessment-date, .assessment-marks {
+    padding: 0.75rem;
+    border: 2px solid #e1e5e9;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+.add-assessment-btn {
+    background: #17a2b8;
+    color: white;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.add-assessment-btn:hover {
+    background: #138496;
+}
+
+/* Assessments List */
+.assessments-list {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 2rem;
+}
+
+.assessments-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.assessment-card {
+    border: 1px solid #e1e5e9;
+    border-radius: 8px;
+    padding: 1.5rem;
+    background: #f8f9fa;
+}
+
+.assessment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.assessment-type-badge {
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    margin-right: 0.5rem;
+}
+
+.assessment-type-badge.quiz {
+    background: #007bff;
+    color: white;
+}
+
+.assessment-type-badge.assignment {
+    background: #28a745;
+    color: white;
+}
+
+.assessment-type-badge.mid {
+    background: #ffc107;
+    color: #212529;
+}
+
+.assessment-type-badge.final {
+    background: #dc3545;
+    color: white;
+}
+
+.assessment-date {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.assessment-marks-table {
+    margin-top: 1rem;
+}
+
+.assessment-marks-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.assessment-marks-table th {
+    background: #e9ecef;
+    padding: 0.75rem;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+    font-size: 0.8rem;
+}
+
+.assessment-marks-table td {
+    padding: 0.75rem;
+    border-bottom: 1px solid #dee2e6;
+    font-size: 0.8rem;
+}
+
+/* Overall Marks */
+.overall-marks {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.overall-marks-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.overall-marks-table th {
+    background: #f8f9fa;
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+}
+
+.overall-marks-table td {
+    padding: 1rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+/* Status styles */
+.status.good {
+    background: #d4edda;
+    color: #155724;
+    padding: 0.25rem 0.5rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.status.debar {
+    background: #f8d7da;
+    color: #721c24;
+    padding: 0.25rem 0.5rem;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+/* No assessments message */
+.no-assessments {
+    text-align: center;
+    color: #6c757d;
+    font-style: italic;
+    padding: 2rem;
+}
+
+/* Add these new styles to TeacherDashboard.css */
+
+/* Delete Assessment Button */
+.delete-assessment-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.delete-assessment-btn:hover {
+    background: #c82333;
+    transform: translateY(-1px);
+}
+
+/* Assessment Header Layout */
+.assessment-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.assessment-title-section {
+    flex: 1;
+}
+
+.assessment-title-section h4 {
+    margin: 0 0 0.5rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* No Marks Warning */
+.no-marks-warning {
+    font-size: 0.7rem;
+    color: #dc3545;
+    font-weight: 600;
+    margin-top: 0.25rem;
+}
+
+/* Weighting Information */
+.weighting-info {
+    background: #e8f5e8;
+    border: 1px solid #28a745;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-top: 1.5rem;
+}
+
+.weighting-info h4 {
+    margin: 0 0 1rem 0;
+    color: #155724;
+    font-size: 1rem;
+}
+
+.weight-breakdown {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.5rem;
+}
+
+.weight-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem;
+    background: white;
+    border-radius: 4px;
+}
+
+.weight-type {
+    font-weight: 600;
+    color: #333;
+}
+
+.weight-percentage {
+    color: #28a745;
+    font-weight: 600;
+}
+
+/* Enhanced assessment card styling */
+.assessment-card {
+    border: 1px solid #e1e5e9;
+    border-radius: 8px;
+    padding: 1.5rem;
+    background: #f8f9fa;
+    position: relative;
+}
+
+/* Responsive design for assessment header */
+@media (max-width: 768px) {
+    .assessment-header {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .delete-assessment-btn {
+        align-self: flex-end;
+    }
+}

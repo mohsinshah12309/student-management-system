@@ -1,0 +1,355 @@
+/* Custom CSS for Student Portal */
+
+/* Custom color variables */
+:root {
+  --primary-blue: #2c5aa0;
+  --secondary-blue: #3a7bd5;
+  --success-green: #28a745;
+  --warning-orange: #fd7e14;
+  --danger-red: #dc3545;
+  --light-gray: #f8f9fa;
+  --border-gray: #dee2e6;
+  --text-dark: #343a40;
+  --text-muted: #6c757d;
+}
+
+/* Global styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  color: var(--text-dark);
+}
+
+/* Custom button styles */
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(42, 90, 160, 0.3);
+}
+
+.btn-outline-primary {
+  border: 2px solid var(--primary-blue);
+  color: var(--primary-blue);
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-blue);
+  transform: translateY(-1px);
+}
+
+/* Card enhancements */
+.custom-card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.custom-card:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.card-header-custom {
+  background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+  color: white;
+  border-radius: 12px 12px 0 0 !important;
+  padding: 15px 20px;
+  font-weight: 600;
+}
+
+/* Table enhancements */
+.table-custom {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.table-custom thead th {
+  background-color: var(--primary-blue);
+  color: white;
+  border: none;
+  padding: 15px 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.85em;
+  letter-spacing: 0.5px;
+}
+
+.table-custom tbody td {
+  padding: 12px;
+  vertical-align: middle;
+  border-color: var(--border-gray);
+}
+
+.table-custom tbody tr:hover {
+  background-color: rgba(42, 90, 160, 0.05);
+}
+
+/* Sidebar enhancements */
+.sidebar-custom {
+  background: linear-gradient(180deg, var(--primary-blue), #1e3a5f);
+  color: white;
+  min-height: 100vh;
+}
+
+.sidebar-custom .nav-link {
+  color: rgba(255, 255, 255, 0.8);
+  padding: 12px 20px;
+  margin: 4px 0;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.sidebar-custom .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  transform: translateX(5px);
+}
+
+.sidebar-custom .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-weight: 600;
+}
+
+/* Header enhancements */
+.header-custom {
+  background: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  border: none;
+}
+
+/* Progress bar customizations */
+.progress-custom {
+  height: 10px;
+  border-radius: 10px;
+  background-color: #e9ecef;
+}
+
+.progress-bar-custom {
+  border-radius: 10px;
+  background: linear-gradient(90deg, var(--success-green), #20c997);
+}
+
+/* Badge customizations */
+.badge-custom {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 0.8em;
+}
+
+/* Form enhancements */
+.form-control-custom {
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  padding: 10px 15px;
+  transition: all 0.3s ease;
+}
+
+.form-control-custom:focus {
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 0.2rem rgba(42, 90, 160, 0.25);
+}
+
+/* Alert customizations */
+.alert-custom {
+  border: none;
+  border-radius: 10px;
+  padding: 15px 20px;
+  border-left: 4px solid;
+}
+
+.alert-success-custom {
+  background-color: #d4edda;
+  border-left-color: var(--success-green);
+  color: #155724;
+}
+
+.alert-warning-custom {
+  background-color: #fff3cd;
+  border-left-color: var(--warning-orange);
+  color: #856404;
+}
+
+.alert-danger-custom {
+  background-color: #f8d7da;
+  border-left-color: var(--danger-red);
+  color: #721c24;
+}
+
+/* Dashboard stats cards */
+.stat-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.stat-number {
+  font-size: 2.5em;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.stat-label {
+  font-size: 0.9em;
+  opacity: 0.9;
+  margin-bottom: 0;
+}
+
+/* Login page enhancements */
+.login-container {
+  background: linear-gradient(135deg, var(--primary-blue) 0%, #3a7bd5 100%);
+  min-height: 100vh;
+}
+
+.login-card {
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+/* Role selection cards */
+.role-card {
+  border: 2px solid transparent;
+  border-radius: 15px;
+  padding: 30px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.role-card:hover {
+  border-color: var(--primary-blue);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.role-card.selected {
+  border-color: var(--primary-blue);
+  background: linear-gradient(135deg, #f8f9ff, #e3f2fd);
+}
+
+/* Attendance status indicators */
+.attendance-good {
+  background: linear-gradient(135deg, #d4edda, #c3e6cb);
+  color: #155724;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.attendance-warning {
+  background: linear-gradient(135deg, #fff3cd, #ffeaa7);
+  color: #856404;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+.attendance-danger {
+  background: linear-gradient(135deg, #f8d7da, #f5c6cb);
+  color: #721c24;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+/* Grade indicators */
+.grade-A { background: linear-gradient(135deg, #28a745, #20c997); color: white; }
+.grade-B { background: linear-gradient(135deg, #17a2b8, #6f42c1); color: white; }
+.grade-C { background: linear-gradient(135deg, #ffc107, #fd7e14); color: white; }
+.grade-D { background: linear-gradient(135deg, #dc3545, #e83e8c); color: white; }
+
+/* Responsive design improvements */
+@media (max-width: 768px) {
+  .sidebar-custom {
+    min-height: auto;
+  }
+  
+  .stat-number {
+    font-size: 2em;
+  }
+  
+  .table-custom {
+    font-size: 0.9em;
+  }
+  
+  .login-card {
+    margin: 20px;
+  }
+}
+
+/* Animation classes */
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.slide-in-left {
+  animation: slideInLeft 0.5s ease-out;
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* Loading spinner */
+.loading-spinner {
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid var(--primary-blue);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .sidebar-custom {
+    display: none !important;
+  }
+  
+  .header-custom {
+    display: none !important;
+  }
+}
